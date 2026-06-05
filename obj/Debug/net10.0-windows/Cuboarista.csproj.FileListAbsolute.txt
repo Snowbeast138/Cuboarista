@@ -1,0 +1,15 @@
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\bin\Debug\net10.0-windows\Cuboarista.exe
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\bin\Debug\net10.0-windows\Cuboarista.deps.json
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\bin\Debug\net10.0-windows\Cuboarista.runtimeconfig.json
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\bin\Debug\net10.0-windows\Cuboarista.dll
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\bin\Debug\net10.0-windows\Cuboarista.pdb
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\Cuboarista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\Cuboarista.AssemblyInfoInputs.cache
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\Cuboarista.AssemblyInfo.cs
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\Cuboarista.csproj.CoreCompileInputs.cache
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\Cuboarista.sourcelink.json
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\Cuboarista.dll
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\refint\Cuboarista.dll
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\Cuboarista.pdb
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\Cuboarista.genruntimeconfig.cache
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Graficas\Cuboarista\obj\Debug\net10.0-windows\ref\Cuboarista.dll
